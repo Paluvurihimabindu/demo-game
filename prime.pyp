@@ -9,3 +9,4 @@ def is_prime(n):
 # Example Usage
 print(is_prime(29)) # Output: True
 print(is_prime(30)) # Output: False
+#printing the prime numbers
